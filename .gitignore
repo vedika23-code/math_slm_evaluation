@@ -1,0 +1,10 @@
+.DS_Store
+*.db
+*.pem
+*.backup
+*.bak*
+*.venv/
+venv/
+__pycache__/
+*.pyc
+.env
