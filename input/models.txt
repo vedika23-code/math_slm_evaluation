@@ -1,0 +1,3 @@
+Qwen 3 8B   -> qwen3:8b
+Gemma 3 4B  -> gemma3:4b
+Phi-3 Mini 3.8B -> phi3:latest

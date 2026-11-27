@@ -1,0 +1,33 @@
+{
+  "status": "in_progress",
+  "evaluation": {
+    "model": "phi3:14b",
+    "ollama_url": "http://localhost:11434/api/chat",
+    "dataset": "/Users/kapilvyas/projects/Papers/math_slm_evaluation/input/datasets/MATH-500/math500_questions.json",
+    "max_tokens": 1200,
+    "temperature": 0.0,
+    "think": false,
+    "steps_required": true,
+    "questions_evaluated": 1,
+    "total_questions": 500
+  },
+  "results": [
+    {
+      "position": 1,
+      "benchmark_index": 1,
+      "unique_id": "test/precalculus/807.json",
+      "category": "Precalculus",
+      "level": 2,
+      "problem": "Convert the point $(0,3)$ in rectangular coordinates to polar coordinates.  Enter your answer in the form $(r,\\theta),$ where $r > 0$ and $0 \\le \\theta < 2 \\pi.$",
+      "reference_answer": "\\left( 3, \\frac{\\pi}{2} \\right)",
+      "model_solution": "Step 1: Recall the formulas for converting from rectangular coordinates to polar coordinates:\n\n$r = \\sqrt{x^2 + y^2}$\n\n$\\theta = \\arctan\\left(\\frac{y}{x}\\right)$\n\nStep 2: Plug in the given rectangular coordinates $(0,3)$ into the formulas:\n\n$r = \\sqrt{0^2 + 3^2} = \\sqrt{9} = 3$\n\n$\\theta = \\arctan\\left(\\frac{3}{0}\\right)$\n\nStep 3: Since the point is on the positive y-axis, we know that $\\theta = \\frac{\\pi}{2}$.\n\nFinal Answer: $(3, \\frac{\\pi}{2})$",
+      "model_extracted_answer": "(3, \\frac{\\pi}{2})",
+      "extraction_method": "explicit_answer_label",
+      "mathematical_correct": true,
+      "strict_correct": true,
+      "truncated": false,
+      "api_error": null,
+      "elapsed_seconds": 14.804641962051392
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+======================================================================
+MATH-500 DATASET ANALYSIS REPORT
+======================================================================
+
+Dataset
+----------------------------------------------------------------------
+Source: HuggingFaceH4/MATH-500
+Total questions: 500
+Purpose: SLM mathematical reasoning evaluation
+
+SUBJECT DISTRIBUTION
+----------------------------------------------------------------------
+Algebra: 124 (24.8%)
+Intermediate Algebra: 97 (19.4%)
+Prealgebra: 82 (16.4%)
+Number Theory: 62 (12.4%)
+Precalculus: 56 (11.2%)
+Geometry: 41 (8.2%)
+Counting & Probability: 38 (7.6%)
+
+DIFFICULTY DISTRIBUTION
+----------------------------------------------------------------------
+Level 1: 43 (8.6%)
+Level 2: 90 (18.0%)
+Level 3: 105 (21.0%)
+Level 4: 128 (25.6%)
+Level 5: 134 (26.8%)
+
+Level 4-5 total: 262 (52.4%)
+
+SUBJECT × DIFFICULTY
+----------------------------------------------------------------------
+
+Algebra
+  Level 1: 17
+  Level 2: 21
+  Level 3: 26
+  Level 4: 30
+  Level 5: 30
+
+Counting & Probability
+  Level 1: 2
+  Level 2: 7
+  Level 3: 4
+  Level 4: 13
+  Level 5: 12
+
+Geometry
+  Level 1: 2
+  Level 2: 8
+  Level 3: 8
+  Level 4: 10
+  Level 5: 13
+
+Intermediate Algebra
+  Level 1: 7
+  Level 2: 12
+  Level 3: 19
+  Level 4: 23
+  Level 5: 36
+
+Number Theory
+  Level 1: 5
+  Level 2: 10
+  Level 3: 16
+  Level 4: 19
+  Level 5: 12
+
+Prealgebra
+  Level 1: 7
+  Level 2: 19
+  Level 3: 17
+  Level 4: 20
+  Level 5: 19
+
+Precalculus
+  Level 1: 3
+  Level 2: 13
+  Level 3: 15
+  Level 4: 13
+  Level 5: 12
+
+DATA QUALITY
+----------------------------------------------------------------------
+missing_problem: 0
+missing_solution: 0
+missing_answer: 0
+missing_subject: 0
+missing_level: 0
+duplicate_count: 0
+
+QUESTION LENGTH
+----------------------------------------------------------------------
+Shortest: 20 characters
+Longest: 1733 characters
+Average: 195.9 characters
+
+RESEARCH NOTES
+----------------------------------------------------------------------
+The dataset contains 500 mathematical problems with subject and difficulty metadata.
+Difficulty levels range from Level 1 through Level 5.
+Level 4 and Level 5 problems are treated as the higher-difficulty portion of the benchmark.
+The original subject and level labels are preserved.

@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "model": "hf.co/tensorblock/Phi-3.5-MoE-instruct-GGUF:Q2_K",
+    "dataset": "input/datasets/MATH-500/math500_questions.json",
+    "question_count": 5,
+    "expected_question_count": 500,
+    "temperature": 0,
+    "num_predict": 2500,
+    "think": false,
+    "ollama_api": "http://localhost:11434/api/generate",
+    "max_reasoning_steps": 12,
+    "reference_answers_sent_to_ollama": false,
+    "mathematical_correct": 2,
+    "strict_correct": 1,
+    "mathematical_accuracy": 0.4,
+    "strict_accuracy": 0.2,
+    "category_results": {
+      "Precalculus": {
+        "total": 1,
+        "math_correct": 0,
+        "strict_correct": 0
+      },
+      "Intermediate Algebra": {
+        "total": 1,
+        "math_correct": 0,
+        "strict_correct": 0
+      },
+      "Algebra": {
+        "total": 2,
+        "math_correct": 1,
+        "strict_correct": 0
+      },
+      "Number Theory": {
+        "total": 1,
+        "math_correct": 1,
+        "strict_correct": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "question_number": 1,
+      "benchmark_index": 1,
+      "unique_id": "test/precalculus/807.json",
+      "subject": "Precalculus",
+      "level": 2,
+      "problem": "Convert the point $(0,3)$ in rectangular coordinates to polar coordinates.  Enter your answer in the form $(r,\\theta),$ where $r > 0$ and $0 \\le \\theta < 2 \\pi.$",
+      "reference_answer": "\\left( 3, \\frac{\\pi}{2} \\right)",
+      "model_answer": "",
+      "model_solution": "",
+      "extraction_method": "corrupted_response",
+      "mathematical_correct": false,
+      "strict_correct": false,
+      "elapsed_seconds": 601.5185840129852,
+      "error": "empty_response"
+    },
+    {
+      "question_number": 2,
+      "benchmark_index": 2,
+      "unique_id": "test/intermediate_algebra/1994.json",
+      "subject": "Intermediate Algebra",
+      "level": 5,
+      "problem": "Define\n\\[p = \\sum_{k = 1}^\\infty \\frac{1}{k^2} \\quad \\text{and} \\quad q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}.\\]Find a way to write\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\]in terms of $p$ and $q.$",
+      "reference_answer": "p - q",
+      "model_answer": "",
+      "model_solution": "",
+      "extraction_method": "corrupted_response",
+      "mathematical_correct": false,
+      "strict_correct": false,
+      "elapsed_seconds": 606.8612458705902,
+      "error": "empty_response"
+    },
+    {
+      "question_number": 3,
+      "benchmark_index": 3,
+      "unique_id": "test/algebra/2584.json",
+      "subject": "Algebra",
+      "level": 3,
+      "problem": "If $f(x) = \\frac{3x-2}{x-2}$, what is the value of $f(-2) +f(-1)+f(0)$? Express your answer as a common fraction.",
+      "reference_answer": "\\frac{14}{3}",
+      "model_answer": "14/3",
+      "model_solution": "Step 1: Evaluate f(-2)\nf(-2) = (3(-2) - 2) / ((-2) - 2) = (-6 - 2) / (-4) = 8 / 4 = 2\n\nStep 2: Evaluate f(-1)\nf(-1) = (3(-1) - 2) / ((-1) - 2) = (-3 - 2) / (-3) = 5 / 3\n\nStep 3: Evaluate f(0)\nf(0) = (3(0) - 2) / (0 - 2) = (-2) / (-2) = 1\n\nStep 4: Add the results\nf(-2) + f(-1) + f(0) = 2 + 5/3 + 1 = 6/3 + 5/3 + 3/3 = 14/3\n\nFinal Answer: 14/3",
+      "extraction_method": "final_answer_label",
+      "mathematical_correct": true,
+      "strict_correct": false,
+      "elapsed_seconds": 515.1910729408264,
+      "error": ""
+    },
+    {
+      "question_number": 4,
+      "benchmark_index": 4,
+      "unique_id": "test/number_theory/572.json",
+      "subject": "Number Theory",
+      "level": 3,
+      "problem": "How many positive whole-number divisors does 196 have?",
+      "reference_answer": "9",
+      "model_answer": "9",
+      "model_solution": "Step 1: Prime factorize 196\n196 = 2^2 * 49\nStep 2: Recognize that 49 is 7^2\n196 = 2^2 * 7^2\nStep 3: Count the number of divisors\nThe number of divisors is found by adding 1 to each of the exponents in the prime factorization and then multiplying the results\n(2+1) * (2+1) = 3 * 3\nStep 4: Calculate the result\n3 * 3 = 9\nFinal Answer: 9",
+      "extraction_method": "final_answer_label",
+      "mathematical_correct": true,
+      "strict_correct": true,
+      "elapsed_seconds": 381.7524402141571,
+      "error": ""
+    },
+    {
+      "question_number": 5,
+      "benchmark_index": 5,
+      "unique_id": "test/algebra/1349.json",
+      "subject": "Algebra",
+      "level": 2,
+      "problem": "The results of a cross-country team's training run are graphed below. Which student has the greatest average speed? [asy]\nfor ( int i = 1; i <= 7; ++i )\n{\n\ndraw((i,0)--(i,6));\n}\n\nfor ( int i = 1; i <= 5; ++i )\n{\n\ndraw((0,i)--(8,i));\n}\ndraw((-0.5,0)--(8,0), linewidth(1));\ndraw((0,-0.5)--(0,6), linewidth(1));\nlabel(\"$O$\", (0,0), SW);\nlabel(scale(.85)*rotate(90)*\"distance\", (0, 3), W);\nlabel(scale(.85)*\"time\", (4, 0), S);\ndot((1.25, 4.5));\nlabel(scale(.85)*\"Evelyn\", (1.25, 4.8), N);\ndot((2.5, 2.2));\nlabel(scale(.85)*\"Briana\", (2.5, 2.2), S);\ndot((4.25,5.2));\nlabel(scale(.85)*\"Carla\", (4.25, 5.2), SE);\ndot((5.6, 2.8));\nlabel(scale(.85)*\"Debra\", (5.6, 2.8), N);\ndot((6.8, 1.4));\nlabel(scale(.85)*\"Angela\", (6.8, 1.4), E);\n[/asy]",
+      "reference_answer": "\\text{Evelyn}",
+      "model_answer": "",
+      "model_solution": "",
+      "extraction_method": "corrupted_response",
+      "mathematical_correct": false,
+      "strict_correct": false,
+      "elapsed_seconds": 606.0218098163605,
+      "error": "empty_response"
+    }
+  ]
+}
